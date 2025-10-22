@@ -8,10 +8,10 @@
 
    ```bash
    # clone repo dengan git command berikut
-   $ git clone https://github.com/aafrzl/ucapan-ultah.git
+   $ git clone https://github.com/XiezhoID/ultah-acaaa.git
 
    # masuk ke folder project
-   $ cd ucapan-ultah
+   $ cd ultah-acaaa
 
    # Buka di text editor kesayangan
    $ code .
